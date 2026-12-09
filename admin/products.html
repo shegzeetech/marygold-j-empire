@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Products | MARYGOLD J EMPIRE</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="admin-dashboard-page">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <a href="../index.html" class="admin-brand">
+                MARYGOLD <span>J EMPIRE</span>
+            </a>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="admin-navigation">
+                <a href="dashboard.html">▦ Dashboard</a>
+                <a href="products.html" class="active">◇ Products</a>
+                <a href="orders.html">▤ Orders</a>
+                <a href="customers.html">♙ Customers</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html">↪ Sign Out</a>
+                <a href="../index.html">← View Store</a>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+                <div>
+                    <p class="admin-eyebrow">STORE MANAGEMENT</p>
+                    <h1>Products</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <span class="profile-circle">M</span>
+                    <span>Store Owner</span>
+                </div>
+            </header>
+
+            <section class="products-welcome">
+                <div>
+                    <h2>Manage Your <em>Collection</em></h2>
+                    <p>Add and organise products in your store.</p>
+                </div>
+
+                <button type="button" id="showProductForm" class="add-product-button">
+                    + Add New Product
+                </button>
+            </section>
+
+            <section class="products-management-panel">
+
+                <div class="products-toolbar">
+                    <div>
+                        <h2>All Products</h2>
+                        <p>Manage your store inventory here.</p>
+                    </div>
+
+                    <input
+                        type="search"
+                        id="adminProductSearch"
+                        placeholder="Search products..."
+                    >
+                </div>
+
+                <div class="products-table-wrapper">
+                    <table class="admin-products-table">
+                        <thead>
+                            <tr>
+                                <th>PRODUCT</th>
+                                <th>CATEGORY</th>
+                                <th>PRICE</th>
+                                <th>STOCK</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminProductsList">
+                            <tr>
+                                <td colspan="5">Loading products...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="products-note">
+                    Products added here will be saved in this browser for now.
+                </p>
+
+            </section>
+
+            <section class="product-form-panel" id="productFormPanel" hidden>
+
+                <h2>Add a New Product</h2>
+                <p>Enter the details of the item you want to sell.</p>
+
+                <form id="adminProductForm">
+
+                    <label for="newProductName">Product Name</label>
+                    <input type="text" id="newProductName"
+                        placeholder="e.g. Elegant Women's Dress" required>
+
+                    <label for="newProductCategory">Category</label>
+                    <select id="newProductCategory" required>
+                        <option value="">Choose a category</option>
+                        <option>Women's Wear</option>
+                        <option>Men's Wear</option>
+                        <option>Baby Wear</option>
+                        <option>Shoes</option>
+                        <option>Slippers</option>
+                        <option>Fashion Bags</option>
+                        <option>Watches</option>
+                        <option>Accessories</option>
+                        <option>Water Bottles</option>
+                    </select>
+
+                    <label for="newProductPrice">Selling Price (₦)</label>
+                    <input type="number" id="newProductPrice"
+                        min="1" step="1" placeholder="Enter price" required>
+
+                    <label for="newProductStock">Available Stock</label>
+                    <input type="number" id="newProductStock"
+                        min="0" step="1" placeholder="Enter quantity" required>
+
+                    <label for="newProductDescription">Product Description</label>
+                    <textarea id="newProductDescription"
+                        placeholder="Describe the product"></textarea>
+
+                    <label for="newProductImage">Product Photograph</label>
+                    <input type="file" id="newProductImage"
+                        accept="image/*" required>
+
+                    <div class="product-form-actions">
+                        <button type="submit" class="add-product-button">
+                            SAVE PRODUCT
+                        </button>
+
+                        <button type="button" id="cancelProductForm"
+                            class="cancel-product-button">
+                            CANCEL
+                        </button>
+                    </div>
+
+                    <p id="productFormMessage"></p>
+
+                </form>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="products.js"></script>
+
+</body>
+</html>

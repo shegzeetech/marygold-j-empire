@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | MARYGOLD J EMPIRE</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="admin-dashboard-page">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <a href="../index.html" class="admin-brand">
+                MARYGOLD <span>J EMPIRE</span>
+            </a>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="admin-navigation">
+                <a href="dashboard.html" class="active">▦ Dashboard</a>
+                <a href="products.html">◇ Products</a>
+                <a href="orders.html">▤ Orders</a>
+                <a href="customers.html">♙ Customers</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html">↪ Sign Out</a>
+                <a href="../index.html">← View Store</a>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+                <div>
+                    <p class="admin-eyebrow">STORE OVERVIEW</p>
+                    <h1>Dashboard</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <span class="profile-circle">M</span>
+                    <span>Store Owner</span>
+                </div>
+            </header>
+
+            <section class="dashboard-welcome">
+                <div>
+                    <p>WELCOME TO YOUR STORE</p>
+                    <h2>Good day, <em>Marygold!</em></h2>
+                    <span>Here's an overview of your fashion business.</span>
+                </div>
+
+                <span class="welcome-symbol">✦</span>
+            </section>
+
+            <section class="dashboard-stats">
+
+                <article class="stat-card">
+                    <span class="stat-icon">◇</span>
+                    <p>Total Products</p>
+                    <h2 id="dashboardProducts">0</h2>
+                    <small>Products in your store</small>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-icon">▤</span>
+                    <p>Total Orders</p>
+                    <h2 id="dashboardOrders">0</h2>
+                    <small>Orders received</small>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-icon">♙</span>
+                    <p>Total Customers</p>
+                    <h2 id="dashboardCustomers">0</h2>
+                    <small>Registered customers</small>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-icon">₦</span>
+                    <p>Total Sales</p>
+                    <h2 id="dashboardSales">₦0</h2>
+                    <small>Recorded sales</small>
+                </article>
+
+            </section>
+
+            <section class="dashboard-content">
+
+                <div class="dashboard-panel">
+
+                    <div class="panel-heading">
+                        <h2>Recent Orders</h2>
+                        <a href="orders.html">View all</a>
+                    </div>
+
+                    <div id="dashboardRecentOrders" class="empty-dashboard">
+                        <span>▤</span>
+                        <h3>No orders yet</h3>
+                        <p>Customer orders will appear here.</p>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-panel quick-actions">
+
+                    <h2>Quick Actions</h2>
+
+                    <a href="products.html">
+                        <span>＋</span>
+                        <div>
+                            <strong>Manage Products</strong>
+                            <small>Add or update store products</small>
+                        </div>
+                    </a>
+
+                    <a href="orders.html">
+                        <span>▤</span>
+                        <div>
+                            <strong>Manage Orders</strong>
+                            <small>View customer purchases</small>
+                        </div>
+                    </a>
+
+                    <a href="customers.html">
+                        <span>♙</span>
+                        <div>
+                            <strong>View Customers</strong>
+                            <small>Manage customer information</small>
+                        </div>
+                    </a>
+
+                </div>
+
+            </section>
+
+            <footer class="admin-dashboard-footer">
+                MARYGOLD J EMPIRE · STORE MANAGEMENT
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

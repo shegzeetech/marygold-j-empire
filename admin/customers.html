@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Customers | MARYGOLD J EMPIRE</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="admin-dashboard-page">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <a href="../index.html" class="admin-brand">
+                MARYGOLD <span>J EMPIRE</span>
+            </a>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="admin-navigation">
+                <a href="dashboard.html">▦ Dashboard</a>
+                <a href="products.html">◇ Products</a>
+                <a href="orders.html">▤ Orders</a>
+                <a href="customers.html" class="active">♙ Customers</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html">↪ Sign Out</a>
+                <a href="../index.html">← View Store</a>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+                <div>
+                    <p class="admin-eyebrow">STORE MANAGEMENT</p>
+                    <h1>Customers</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <span class="profile-circle">M</span>
+                    <span>Store Owner</span>
+                </div>
+            </header>
+
+            <section class="products-welcome">
+                <div>
+                    <h2>Know Your <em>Customers</em></h2>
+                    <p>View and manage your store's customer information.</p>
+                </div>
+            </section>
+
+            <section class="orders-stats">
+
+                <article class="stat-card">
+                    <p>Total Customers</p>
+                    <h2 id="totalCustomers">0</h2>
+                    <small>Registered customers</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>New Customers</p>
+                    <h2 id="newCustomers">0</h2>
+                    <small>Recently registered</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Active Customers</p>
+                    <h2 id="activeCustomers">0</h2>
+                    <small>Customers who have shopped</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Returning Customers</p>
+                    <h2 id="returningCustomers">0</h2>
+                    <small>Customers who ordered again</small>
+                </article>
+
+            </section>
+
+            <section class="products-management-panel">
+
+                <div class="products-toolbar">
+                    <div>
+                        <h2>Customer Directory</h2>
+                        <p>View your registered customers.</p>
+                    </div>
+
+                    <input
+                        type="search"
+                        id="customerSearch"
+                        placeholder="Search name, email or phone..."
+                    >
+                </div>
+
+                <div class="products-table-wrapper">
+
+                    <table class="admin-products-table">
+                        <thead>
+                            <tr>
+                                <th>CUSTOMER</th>
+                                <th>EMAIL ADDRESS</th>
+                                <th>PHONE NUMBER</th>
+                                <th>DATE JOINED</th>
+                                <th>ORDERS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminCustomersList">
+                            <tr>
+                                <td colspan="5" style="text-align:center; padding:45px 15px;">
+                                    <strong>No customers yet</strong>
+                                    <p style="color:#999; font-size:12px;">
+                                        Customer records will appear here when the account system is connected.
+                                    </p>
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p class="products-note">
+                    Customer records will be connected to the registration and checkout system.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="customers.js"></script>
+
+</body>
+</html>

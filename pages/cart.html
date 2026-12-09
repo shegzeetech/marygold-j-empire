@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Bag | MARYGOLD J EMPIRE</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="shop-page">
+
+    <header class="shop-header">
+        <a href="../index.html" class="shop-logo">
+            MARYGOLD <span>J EMPIRE</span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="shop.html">Home</a>
+            <a href="shop.html#categories">Categories</a>
+            <a href="shop.html#trending">Trending</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="cart.html" class="bag-link">
+                Bag <span id="cartCount">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="cart-page">
+
+        <section class="cart-heading">
+            <p>YOUR SELECTION</p>
+            <h1>Shopping <em>Bag</em></h1>
+            <a href="shop.html">← Continue shopping</a>
+        </section>
+
+        <div class="cart-layout">
+
+            <section class="cart-items-section">
+                <h2>Your items</h2>
+
+                <div id="cartItems">
+                    <!-- JavaScript displays bag items here -->
+                </div>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>Order summary</h2>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong id="cartSubtotal">₦0</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Delivery</span>
+                    <strong id="cartDelivery">Calculated at checkout</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong id="cartTotal">₦0</strong>
+                </div>
+
+                <button id="checkoutButton" class="checkout-button">
+                    PROCEED TO CHECKOUT →
+                </button>
+
+                <p class="cart-note">
+                    Delivery and payment details will be confirmed
+                    during checkout.
+                </p>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="shop-footer">
+        <h2>MARYGOLD J EMPIRE</h2>
+        <p>STYLE • ELEGANCE • CONFIDENCE</p>
+        <a href="https://wa.me/2349033709140" target="_blank">
+            Contact us on WhatsApp
+        </a>
+        <p class="copyright">© 2026 MARYGOLD J EMPIRE</p>
+    </footer>
+
+    <nav class="mobile-bottom-nav">
+        <a href="shop.html">⌂<span>Home</span></a>
+        <a href="shop.html#categories">◇<span>Categories</span></a>
+        <a href="cart.html" class="active">♧<span>Bag</span></a>
+    </nav>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

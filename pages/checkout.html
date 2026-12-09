@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | MARYGOLD J EMPIRE</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="shop-page">
+
+    <header class="shop-header">
+        <a href="../index.html" class="shop-logo">
+            MARYGOLD <span>J EMPIRE</span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="shop.html">Home</a>
+            <a href="cart.html">Shopping Bag</a>
+        </nav>
+    </header>
+
+    <main class="checkout-page">
+
+        <section class="cart-heading">
+            <p>ALMOST THERE</p>
+            <h1>Secure <em>Checkout</em></h1>
+            <a href="cart.html">← Back to shopping bag</a>
+        </section>
+
+        <div class="checkout-layout">
+
+            <section class="checkout-form-section">
+
+                <h2>Delivery Information</h2>
+
+                <form id="checkoutForm">
+
+                    <label for="customerName">Full Name</label>
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                    <label for="customerPhone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                    <label for="customerEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <label for="customerAddress">Delivery Address</label>
+                    <textarea
+                        id="customerAddress"
+                        placeholder="Enter your complete delivery address"
+                        required
+                    ></textarea>
+
+                    <label for="customerCity">City</label>
+                    <input
+                        type="text"
+                        id="customerCity"
+                        placeholder="Enter your city"
+                        required
+                    >
+
+                    <label for="customerState">State</label>
+                    <input
+                        type="text"
+                        id="customerState"
+                        placeholder="Enter your state"
+                        required
+                    >
+
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Pay on Delivery"
+                            required
+                        >
+                        Pay on Delivery
+                    </label>
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Online Payment"
+                        >
+                        Online Payment
+                    </label>
+
+                    <button type="submit" class="checkout-button">
+                        PLACE ORDER
+                    </button>
+
+                </form>
+
+            </section>
+
+            <aside class="cart-summary">
+
+                <h2>Your Order</h2>
+
+                <div id="checkoutItems">
+                    Your products will appear here.
+                </div>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong id="checkoutSubtotal">₦0</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong id="checkoutTotal">₦0</strong>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | MARYGOLD J EMPIRE</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="shop-page">
+
+    <header class="shop-header">
+        <a href="../index.html" class="shop-logo">
+            MARYGOLD <span>J EMPIRE</span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="shop.html">Home</a>
+            <a href="shop.html#categories">Categories</a>
+            <a href="shop.html#bags">Collections</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="cart.html" class="bag-link">
+                Bag <span id="cartCount">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="product-detail-page">
+
+        <a href="shop.html" class="back-link">
+            ← Back to shopping
+        </a>
+
+        <section class="product-detail-layout" id="productDetail">
+
+            <div class="product-detail-image">
+                <img
+                    id="productImage"
+                    src=""
+                    alt="Product image"
+                >
+            </div>
+
+            <div class="product-detail-info">
+
+                <p id="productCategory" class="detail-category">
+                    COLLECTION
+                </p>
+
+                <h1 id="productName">Loading product...</h1>
+
+                <h2 id="productPrice">₦0</h2>
+
+                <p id="productDescription" class="detail-description">
+                    Discover timeless style and quality fashion
+                    with MARYGOLD J EMPIRE.
+                </p>
+
+                <div class="detail-option">
+                    <label for="productSize">Select Size</label>
+
+                    <select id="productSize">
+                        <option value="">Choose a size</option>
+                        <option value="Small">Small</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Large">Large</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+
+                <div class="detail-option">
+                    <label for="productQuantity">Quantity</label>
+
+                    <input
+                        type="number"
+                        id="productQuantity"
+                        value="1"
+                        min="1"
+                    >
+                </div>
+
+                <button
+                    id="addToBagButton"
+                    class="add-to-bag-button"
+                    type="button"
+                >
+                    ADD TO BAG
+                </button>
+
+                <p class="detail-note">
+                    Quality fashion. Timeless confidence.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="shop-footer">
+        <p>© 2026 MARYGOLD J EMPIRE. All rights reserved.</p>
+    </footer>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

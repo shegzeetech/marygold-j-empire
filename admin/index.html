@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | MARYGOLD J EMPIRE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #f6f3ed;
+            color: #29283d;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 21px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .brand span {
+            color: #b99a62;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px 55px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 450px;
+            background: white;
+            padding: 45px;
+            border: 1px solid #e9e5dd;
+            box-shadow: 0 15px 45px rgba(0,0,0,.06);
+        }
+
+        .eyebrow {
+            color: #b99a62;
+            font-size: 10px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 37px;
+            font-weight: normal;
+        }
+
+        h1 em {
+            color: #b99a62;
+        }
+
+        .intro {
+            color: #777681;
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 14px 0 30px;
+        }
+
+        .field {
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 9px;
+        }
+
+        input {
+            width: 100%;
+            height: 49px;
+            padding: 0 14px;
+            border: 1px solid #e5e1d9;
+            outline: none;
+            font-size: 13px;
+        }
+
+        input:focus {
+            border-color: #b99a62;
+        }
+
+        button {
+            width: 100%;
+            height: 50px;
+            border: none;
+            background: #29283d;
+            color: white;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+
+        button:hover {
+            background: #45435e;
+        }
+
+        .message {
+            min-height: 18px;
+            margin-top: 13px;
+            color: #a33b35;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 22px;
+            color: #777681;
+            font-size: 12px;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #99969a;
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        @media(max-width: 480px) {
+            .login-card {
+                padding: 32px 23px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            MARYGOLD <span>J</span> EMPIRE
+        </div>
+    </header>
+
+    <main>
+        <section class="login-card">
+
+            <p class="eyebrow">STORE MANAGEMENT</p>
+
+            <h1>Welcome <em>Back.</em></h1>
+
+            <p class="intro">
+                Sign in to manage your store, products,
+                orders and customers.
+            </p>
+
+            <form id="adminLoginForm">
+
+                <div class="field">
+                    <label for="adminEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="adminEmail"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="adminPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <button
+                    type="submit"
+                    id="adminLoginButton"
+                >
+                    SIGN IN
+                </button>
+
+                <p
+                    class="message"
+                    id="adminLoginMessage"
+                    role="alert"
+                ></p>
+
+            </form>
+
+            <a class="back-link" href="../index.html">
+                ← Back to Store
+            </a>
+
+        </section>
+    </main>
+
+    <footer>
+        © MARYGOLD J EMPIRE · STORE ADMINISTRATION
+    </footer>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

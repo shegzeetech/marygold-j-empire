@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARYGOLD J EMPIRE | Fashion Store</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="shop-page">
+
+    <header class="shop-header">
+        <a href="shop.html" class="shop-logo">
+            MARYGOLD <span>J EMPIRE</span>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="shop.html" class="active">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#bags">Collections</a>
+            <a href="#favorites">Favorites</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#productSearch" aria-label="Search">⌕</a>
+            <a href="cart.html" class="cart-link">
+                Bag <span id="cartCount" class="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="shop-intro">
+            <p>WELCOME TO MARYGOLD J EMPIRE</p>
+            <h1>Find your next<br><em>favourite look.</em></h1>
+            <p>Fashion and everyday essentials, carefully selected for you.</p>
+        </section>
+
+        <section class="shop-search">
+            <input
+                type="search"
+                id="productSearch"
+                placeholder="Search clothes, shoes, bags..."
+                aria-label="Search products"
+            >
+        </section>
+
+        <section class="category-shortcuts" id="categories">
+            <h2>Shop by Category</h2>
+
+            <div class="category-shortcut-grid">
+
+                <a href="#bags" class="category-shortcut">
+                    <span>👜</span>
+                    <h3>Bags & Handbags</h3>
+                </a>
+
+                <a href="#men" class="category-shortcut">
+                    <span>👔</span>
+                    <h3>Men's Clothing</h3>
+                </a>
+
+                <a href="#women" class="category-shortcut">
+                    <span>👗</span>
+                    <h3>Women's Clothing</h3>
+                </a>
+
+                <a href="#babies" class="category-shortcut">
+                    <span>🧸</span>
+                    <h3>Baby Clothing</h3>
+                </a>
+
+                <a href="#shoes" class="category-shortcut">
+                    <span>👟</span>
+                    <h3>Shoes & Footwear</h3>
+                </a>
+
+                <a href="#accessories" class="category-shortcut">
+                    <span>⌚</span>
+                    <h3>Watches & Accessories</h3>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="promo-banner">
+            <h2>Style that speaks<br>without saying a word.</h2>
+            <p>Discover beautiful fashion and everyday essentials.</p>
+            <a href="#bags">Explore styles →</a>
+        </section>
+
+        <div id="searchResults" hidden></div>
+
+        <section class="category-section" id="bags">
+            <div class="category-heading">
+                <h2>Bags & Handbags</h2>
+                <button class="view-all-button" data-category="bags">View All →</button>
+            </div>
+            <div class="product-grid" id="bagsGrid"></div>
+        </section>
+
+        <section class="category-section" id="men">
+            <div class="category-heading">
+                <h2>Men's Clothing</h2>
+                <button class="view-all-button" data-category="men">View All →</button>
+            </div>
+            <div class="product-grid" id="menGrid"></div>
+        </section>
+
+        <section class="category-section" id="women">
+            <div class="category-heading">
+                <h2>Women's Clothing</h2>
+                <button class="view-all-button" data-category="women">View All →</button>
+            </div>
+            <div class="product-grid" id="womenGrid"></div>
+        </section>
+
+        <section class="category-section" id="babies">
+            <div class="category-heading">
+                <h2>Baby & Children's Clothing</h2>
+                <button class="view-all-button" data-category="babies">View All →</button>
+            </div>
+            <div class="product-grid" id="babiesGrid"></div>
+        </section>
+
+        <section class="category-section" id="shoes">
+            <div class="category-heading">
+                <h2>Shoes & Footwear</h2>
+                <button class="view-all-button" data-category="shoes">View All →</button>
+            </div>
+            <div class="product-grid" id="shoesGrid"></div>
+        </section>
+
+        <section class="category-section" id="accessories">
+            <div class="category-heading">
+                <h2>Watches & Accessories</h2>
+                <button class="view-all-button" data-category="accessories">View All →</button>
+            </div>
+            <div class="product-grid" id="accessoriesGrid"></div>
+        </section>
+
+        <section class="favorites-section" id="favorites">
+            <h2>My Favorites ♥</h2>
+            <div class="product-grid" id="favoritesGrid"></div>
+        </section>
+
+    </main>
+
+    <footer class="shop-footer">
+        <h2>MARYGOLD J EMPIRE</h2>
+        <p>STYLE • ELEGANCE • CONFIDENCE</p>
+        <p>
+            <a href="https://wa.me/2349033709140" target="_blank">
+                Contact us on WhatsApp
+            </a>
+        </p>
+        <p>© 2026 MARYGOLD J EMPIRE</p>
+    </footer>
+
+    <nav class="mobile-bottom-nav">
+        <a href="shop.html" class="active">
+            <span>⌂</span>
+            <span>Home</span>
+        </a>
+
+        <a href="#categories">
+            <span>◇</span>
+            <span>Categories</span>
+        </a>
+
+        <a href="#favorites">
+            <span>♡</span>
+            <span>Favorites</span>
+        </a>
+
+        <a href="cart.html">
+            <span>♧</span>
+            <span>Bag</span>
+        </a>
+
+        <a href="profile.html">
+            <span>♙</span>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

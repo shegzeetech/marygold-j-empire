@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Orders | MARYGOLD J EMPIRE</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="admin-dashboard-page">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <a href="../index.html" class="admin-brand">
+                MARYGOLD <span>J EMPIRE</span>
+            </a>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="admin-navigation">
+                <a href="dashboard.html">▦ Dashboard</a>
+                <a href="products.html">◇ Products</a>
+                <a href="orders.html" class="active">▤ Orders</a>
+                <a href="customers.html">♙ Customers</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html">↪ Sign Out</a>
+                <a href="../index.html">← View Store</a>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+                <div>
+                    <p class="admin-eyebrow">STORE MANAGEMENT</p>
+                    <h1>Orders</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <span class="profile-circle">M</span>
+                    <span>Store Owner</span>
+                </div>
+            </header>
+
+            <section class="products-welcome">
+                <div>
+                    <h2>Manage Customer <em>Orders</em></h2>
+                    <p>Track purchases and manage customer deliveries.</p>
+                </div>
+            </section>
+
+            <section class="orders-stats">
+
+                <article class="stat-card">
+                    <p>Total Orders</p>
+                    <h2 id="totalOrders">0</h2>
+                    <small>All customer orders</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Pending Orders</p>
+                    <h2 id="pendingOrders">0</h2>
+                    <small>Awaiting confirmation</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Processing</p>
+                    <h2 id="processingOrders">0</h2>
+                    <small>Being prepared</small>
+                </article>
+
+                <article class="stat-card">
+                    <p>Delivered</p>
+                    <h2 id="deliveredOrders">0</h2>
+                    <small>Successfully delivered</small>
+                </article>
+
+            </section>
+
+            <section class="products-management-panel">
+
+                <div class="products-toolbar">
+                    <div>
+                        <h2>All Orders</h2>
+                        <p>Review and manage customer purchases.</p>
+                    </div>
+
+                    <input
+                        type="search"
+                        id="orderSearch"
+                        placeholder="Search by order ID or customer..."
+                    >
+                </div>
+
+                <div class="products-table-wrapper">
+
+                    <table class="admin-products-table">
+                        <thead>
+                            <tr>
+                                <th>ORDER ID</th>
+                                <th>CUSTOMER</th>
+                                <th>DATE</th>
+                                <th>TOTAL</th>
+                                <th>PAYMENT</th>
+                                <th>STATUS</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminOrdersList">
+                            <tr>
+                                <td colspan="7" style="text-align:center; padding:45px 15px;">
+                                    <strong>No orders yet</strong>
+                                    <p style="color:#999; font-size:12px;">
+                                        Orders will appear here when the order system is connected.
+                                    </p>
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p class="products-note">
+                    Orders will be stored and managed when the checkout system is connected.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="orders.js"></script>
+
+</body>
+</html>
